@@ -1,16 +1,28 @@
-## Hi there 👋
+# Portafolio de Operaciones Remotas y Herramientas Web
 
-<!--
-**Juanvivas92/juanvivas92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Colección de aplicaciones web funcionales orientadas a gestión comercial, atención de soporte y control operativo, desarrolladas con enfoque práctico y listas para probar en línea.
 
-Here are some ideas to get you started:
+## Proyectos en vivo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 1. CRM Ligero y Gestor de Leads
+Seguimiento de prospectos, estados de avance y registro de actividad comercial.
+- **Demo en vivo:** https://juanvivas92.rf.gd/crm/login.php
+- **Repositorio:** https://github.com/Juanvivas92/crm-leads-php
+- **Stack:** PHP 8 (PDO), MySQL, HTML5, Bootstrap 5, JavaScript
+
+### 2. Helpdesk y Sistema de Tickets Remoto
+Portal para crear y consultar tickets con código único, acompañado de panel de agente con prioridades, filtros y respuestas rápidas.
+- **Demo en vivo:** https://juanvivas92.rf.gd/tickets/
+- **Panel de Agente:** https://juanvivas92.rf.gd/tickets/login.php
+- **Repositorio:** https://github.com/Juanvivas92/helpdesk-tickets-php
+- **Stack:** PHP 8 (PDO), MySQL, HTML5, Bootstrap 5, JavaScript
+
+### 3. Arthur 2.0 Pro + IA — Sistema Administrativo Multi-Rubro
+Gestión de inventario, compras, ventas, finanzas, créditos y contactos con precios base en USD, conversión dinámica según tasa de referencia y alertas de stock bajo.
+- **Demo en vivo:** https://arthur-2-0-sistema.vercel.app
+- **Repositorio:** https://github.com/Juanvivas92/Arthur2.0
+- **Stack:** HTML5, JavaScript, Tailwind CSS, Firebase, Vercel
+
+## Contacto y disponibilidad
+Disponible para roles remotos de **Operaciones Remotas**, **Asistente Virtual**, **Soporte / Gestión Administrativa** y desarrollo de herramientas web a medida.
+- **LinkedIn:** [Agrega aquí el enlace a tu perfil de LinkedIn]
