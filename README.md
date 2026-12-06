@@ -25,4 +25,4 @@ Gestión de inventario, compras, ventas, finanzas, créditos y contactos con pre
 
 ## Contacto y disponibilidad
 Disponible para roles remotos de **Operaciones Remotas**, **Asistente Virtual**, **Soporte / Gestión Administrativa** y desarrollo de herramientas web a medida.
-- **LinkedIn:** [Agrega aquí el enlace a tu perfil de LinkedIn]
+- **LinkedIn:** [https://www.linkedin.com/in/juanfvivas/]
