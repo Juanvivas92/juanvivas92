@@ -23,6 +23,12 @@ Gestión de inventario, compras, ventas, finanzas, créditos y contactos con pre
 - **Repositorio:** https://github.com/Juanvivas92/Arthur2.0
 - **Stack:** HTML5, JavaScript, Tailwind CSS, Firebase, Vercel
 
+### 4. Portal B2B — Cotizaciones, Órdenes de Compra y Cuentas Corporativas
+Gestión comercial B2B con cotizaciones multi-ítem, descuentos, tasa de referencia configurable, seguimiento de estados (*Borrador, Enviada, Aprobada, Orden Generada, Cobrada*), registro de abonos y estado de cuenta por empresa.
+- **Demo en vivo:** https://juanvivas92.rf.gd/b2b/login.php
+- **Repositorio:** https://github.com/Juanvivas92/b2b-quotes-orders-php
+- **Stack:** PHP 8 (PDO), MySQL, HTML5, Bootstrap 5, JavaScript
+
 ## Contacto y disponibilidad
 Disponible para roles remotos de **Operaciones Remotas**, **Asistente Virtual**, **Soporte / Gestión Administrativa** y desarrollo de herramientas web a medida.
-- **LinkedIn:** [https://www.linkedin.com/in/juanfvivas/]
+- **LinkedIn:** https://www.linkedin.com/in/juanfvivas/
