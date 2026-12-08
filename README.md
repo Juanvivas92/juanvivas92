@@ -29,6 +29,12 @@ Gestión comercial B2B con cotizaciones multi-ítem, descuentos, tasa de referen
 - **Repositorio:** https://github.com/Juanvivas92/b2b-quotes-orders-php
 - **Stack:** PHP 8 (PDO), MySQL, HTML5, Bootstrap 5, JavaScript
 
+### 5. Cobranza & Cartera AR — Gestión de Cobranza y Recuperación de Cartera
+Seguimiento de cuentas por cobrar, días de mora, promesas de pago, registro de abonos, bitácora de gestiones y recordatorios listos para copiar con tasa de referencia configurable.
+- **Demo en vivo:** https://juanvivas92.rf.gd/cobranza/login.php
+- **Repositorio:** https://github.com/Juanvivas92/collections-tracker-php
+- **Stack:** PHP 8 (PDO), MySQL, HTML5, Bootstrap 5, JavaScript
+
 ## Contacto y disponibilidad
 Disponible para roles remotos de **Operaciones Remotas**, **Asistente Virtual**, **Soporte / Gestión Administrativa** y desarrollo de herramientas web a medida.
 - **LinkedIn:** https://www.linkedin.com/in/juanfvivas/
